@@ -1,14 +1,25 @@
+## Table of Contents
+
+- [Overview](#what-is-cli-lib-for)
+- [Scope](#scope)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Requirements](#requirements)
+- [Hello World](#hello-world)
+- [Examples](#examples)
+- [Contributing](#contributing)
+
 ## What is CLI-lib for?
 
 HubSpot's cli-lib aims to provide useful ways of interacting with HubSpot's public APIs.
 
-## Framework-agnostic Integrations
+## Why use it?
 
 HubSpot's cli-lib can integrate with various task runners and bundlers such as Gulp, Grunt, and Webpack.
 
 Internally, the HubSpot cli-lib is consumed by the HubSpot CLI, the official HubSpot Webpack plugin, and the official HubSpot serverless development runtime.
 
-## Functionality
+## Scope
 
 The full scope of the cli-lib is quite large. It provides the ability to manage authentication, custom objects, the file manager, files within the Design Manager, serverless functions, HubDB, and more.
 
