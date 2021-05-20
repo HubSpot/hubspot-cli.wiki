@@ -6,7 +6,7 @@
 - [Usage](#usage)
 - [Requirements](#requirements)
 - [Hello World](#hello-world)
-- [Examples](#examples)
+- [Examples](https://github.com/HubSpot/hubspot-cli/tree/master/examples/cli-lib)
 - [Contributing](#contributing)
 
 ## What is CLI-lib for?
@@ -60,10 +60,6 @@ getDirectoryContentsByPath(accountId, '/').then(response => {
   console.log(response);
 });
 ```
-
-## Examples
-
-For more examples, view the `examples` folder at the root of the repository
 
 ## Contributing
 
