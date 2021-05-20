@@ -4,7 +4,6 @@
 - [Scope](#scope)
 - [Installation](#installation)
 - [Usage](#usage)
-- [Requirements](#requirements)
 - [Hello World](#hello-world)
 - [Examples](https://github.com/HubSpot/hubspot-cli/tree/master/examples/cli-lib)
 - [Contributing](#contributing)
