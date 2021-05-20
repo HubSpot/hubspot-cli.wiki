@@ -84,7 +84,3 @@ getDirectoryContentsByPath(accountId, '/').then(response => {
 1. Create a fork of `https://github.com/HubSpot/hubspot-cli`
 2. Apply your changes to the fork
 3. Open a Pull Request on the `https://github.com/HubSpot/hubspot-cli`
-
----
-
-Licensed under [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0)
