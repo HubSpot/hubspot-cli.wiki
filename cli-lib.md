@@ -24,7 +24,7 @@ The full scope of the cli-lib is quite large. It provides the ability to manage 
 
 ## Installation
 
-- Install Node.js. The [LTS version](https://nodejs.org/en/) is recommended, however the HubSpot CLI supports any version from 10 and up. Installation details can be found at [nodejs.org](https://nodejs.org/en/)
+- Install Node.js. The [LTS version](https://nodejs.org) is recommended, however the HubSpot CLI supports any version from 10 and up. Installation details can be found at [nodejs.org](https://nodejs.org)
 - Install the following modules from NPM:
   - `npm i --global @hubspot/cli`
   - `npm i --save @hubspot/cli-lib`
@@ -64,12 +64,12 @@ getDirectoryContentsByPath(accountId, '/').then(response => {
 
 ### Requirements
 
-- Installed Git
-- Installed node.js >= 10
+- Installed [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+- Installed [node.js](https://nodejs.org) >= 10
 
 ### Clone
 
-`https://github.com/HubSpot/hubspot-cli`
+`git clone https://github.com/HubSpot/hubspot-cli.git`
 
 ### Install Dependencies
 
@@ -81,6 +81,6 @@ getDirectoryContentsByPath(accountId, '/').then(response => {
 
 ### Submitting Changes
 
-1. Create a fork of `https://github.com/HubSpot/hubspot-cli`
+1. Create a [fork](https://github.com/HubSpot/hubspot-cli/fork)
 2. Apply your changes to the fork
-3. Open a Pull Request on the `https://github.com/HubSpot/hubspot-cli`
+3. Open a [Pull Request](https://github.com/HubSpot/hubspot-cli/pulls)
